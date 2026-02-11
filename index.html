@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanjim Ahmed</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background Gradient Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">TA</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Tanjim Ahmed</span>
+                </h1>
+                <p class="hero-subtitle typewriter"></p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/tanjim-ahmed12" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/tanjim-ahmed-fardin" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://scholar.google.com/citations?hl=en&user=q08H314AAAAJ&view_op=list_works&gmla=AJ1KiT2dycrONXIocVJXX9ugembYyXPJHcw-gjXI6l1ycBwHJuZJ1K_FsitJexXNrdb23znLp-MZaBMC2wd6MWuT" aria-label="Google"><i class="fab fa-google"></i></a>
+                    <a href="mailto:fardin1281@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Graduate Software Engineer with strong foundations in Computer Science (MSc & BSc) and practical experience in software development, machine learning, and web applications. Skilled in Python, Java, React, AWS, SQL, CI/CD, and RESTful APIs. Experienced in agile environments and building scalable applications.</p>
+                    <p>Strong problem-solving mindset supported by research experience and a Q1 publication, with a keen interest in Full-Stack engineering, scalable distributed systems, and machine learning applications. Actively seeking software engineering or machine learning engineering opportunities to build reliable, high-impact, and production-grade technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <p>Machine learning & data analysis</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <p>ES6+ & async programming</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                    <p>Component-based architecture</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node"></i>
+                    <h3>Node.js</h3>
+                    <p>Backend & API development</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i>
+                    <h3>Git</h3>
+                    <p>Version control & collaboration</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-deploy"></i>
+                    <h3>CI/CD</h3>
+                    <p>Automated deployment & testing</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Databases</h3>
+                    <p>SQL & NoSQL solutions</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>AWS</h3>
+                    <p>Cloud infrastructure & deployment</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java"></i>
+                    <h3>Java</h3>
+                    <p>Object-oriented programming & enterprise applications</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-linux"></i>
+                    <h3>Linux</h3>
+                    <p>System administration & scripting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SafeWeb</h3>
+                        <p>SafeWeb is a full-stack web security platform that detects Cross-Site Scripting (XSS) attacks using a Machine Learning microservice. The system is built using a microservices architecture and supports real-time scanning, secure authentication, and scalable deployment. This project demonstrates Full-Stack Development + Machine Learning + Backend Engineering + Microservices Architecture in a real-world SaaS-style system.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB Atlas</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+                            <a href="https://github.com/tanjim-ahmed12/safeweb"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Movies App</h3>
+                        <p>A modern web application for browsing and reviewing movies. Built with React, Typescript, and Vite, and styled using Tailwind CSS. The app is deployed to AWS S3 with Cloudfront for fast and secure global delivery.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>AWS S3 & CloudFront</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+                            <a href="https://github.com/tanjim-ahmed12/moviesApp"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather App</h3>
+                        <p>A responsive weather application that displays current weather conditions and forecasts for any location using a public API.</p>
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+                            <a href="https://github.com/tanjim-ahmed12/Weather-App.git"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>ISP Support</h3>
+                        <p>Developed a full-stack web application through which internet users can get support from their respective ISP. PHP Laravel framework used for the whole project and HTML, CSS as the frontend. Used Test-First-Development approach</p>
+                        <div class="project-tags">
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <!-- <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+                            <a href="https://github.com/tanjim-ahmed12/isp-management-1.0.git"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications -->
+        <section id="publications" class="publications">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="placeholder-img">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Federated Ensemble Learning For Transport Mode Detection</h3>
+                        <p>The thesis presents a Transport Mode Detection (TMD) system that predicts peoples mode of transportation using Artificial Intelligence and Internet of Things technology. The Federated Learning hybrid model, which uses a majority voting ensembling method, has an accuracy rate of 94-95% for one dataset and 98-99% for another dataset. The system attempts to explore data privacy and latency issues through Distributed Federated Learning on Vehicular Edge Networks (VEN).</p>
+                        <!-- <div class="project-tags">
+                            <span>Python</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB Atlas</span>
+                        </div> -->
+                        <div class="citation">
+                            <p><strong>Citation:</strong> Md. Mustakin Alam, Tanjim Ahmed, Meraz Hossain, Mehedi Hasan Emo, Md. Kausar Islam Bidhan, Md. Tanzim Reza, Md. Golam Rabiul Alam, Mohammad Mehedi Hassan, Francesco Pupo, Giancarlo Fortino. 
+                                <em>"Federated Ensemble Learning for Transport Mode Detection."</em> Future Generation Computer Systems, Volume 149, 2023, Pages 89-104, ISSN 0167-739X.
+
+                                <p>
+                                <a href="https://doi.org/10.1016/j.future.2023.07.022" target="_blank">
+                                    https://doi.org/10.1016/j.future.2023.07.022
+                                </a>
+                                </p>
+                            </p>
+</div>
+
+                        <div class="publication-links">
+                            <!-- <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a> -->
+                            <!-- <a href="https://doi.org/10.1016/j.future.2023.07.022"><i class="fab fa-google"></i> doi</a> -->
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Work Together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>fardin1281@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Waterford, Ireland</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Open to work</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formspree.io/f/xwvnvzld" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+        <div class="container">
+            <p>&copy; 202 Tanjim Ahmed. Crafted with <i class="fas fa-heart"></i> and code.</p>
+        </div>
+    </footer> -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
